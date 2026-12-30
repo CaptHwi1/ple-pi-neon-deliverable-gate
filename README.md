@@ -42,9 +42,23 @@ Harness unit tests (from this repository):
 python -m unittest discover -s tests -v
 ```
 
+## Figures and Writeup
+
+The competition Writeup text is in [`WRITEUP.md`](WRITEUP.md). Original figures generated from the competition leaderboard snapshot and the committed artifact manifest are in [`figures/`](figures/):
+
+| File | Content |
+|---|---|
+| `figures/cover.png` | Writeup cover image (1600 x 900) |
+| `figures/card.png` | Writeup card and thumbnail image (1280 x 640) |
+| `figures/fig1_architecture.png` | Harness, task container, model endpoint, and gate flow |
+| `figures/fig2_score_cost.png` | Leaderboard score versus cost for all 176 entries |
+| `figures/fig3_dev_failures.png` | Dev-set reward breakdown across 29 tasks |
+
 ## Artifact provenance and disclosures
 
-The committed `artifacts/` directory currently contains the organizers' reference dev-set run carried over from the Pi submission template: Pi 1.1.0 on `google-cloud/claude-opus-5-5` across all 29 dev tasks (mean reward 0.491242). The harness files, prompts, provider metadata, and gate differ from that run, so `kit check` reports the expected artifact/harness mismatch warning. The artifacts were not edited by hand. Local targeted runs and their provenance are recorded in the competition Writeup. Local development used an Alibaba Token Plan OpenAI-compatible endpoint and a local judge/proxy configuration; no Google Cloud credentials or gcloud tooling were used.
+The committed `artifacts/` directory currently contains the organizers' reference dev-set run carried over from the Pi submission template: Pi 1.1.0 on `google-cloud/claude-opus-5-5` across all 29 dev tasks (mean reward 0.491242, 28 of 29 tasks usable, 27 tasks with deliverable files). The harness files, prompts, provider metadata, and gate differ from that run, so `kit check` reports the expected artifact/harness mismatch warning. The artifacts and manifest were not edited by hand.
+
+Local development used an Alibaba Token Plan OpenAI-compatible endpoint, with `gemini-4-neon` mapped to `deepseek-v4-pro` as a local stand-in. Any local judge calls used the proxy mapping of `claude-opus-5-5-judge` to `deepseek-v4-pro`, an open-weight model. No Google Cloud credentials or gcloud tooling were used.
 
 ## License
 
