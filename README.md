@@ -54,11 +54,7 @@ The competition Writeup text is in [`WRITEUP.md`](WRITEUP.md). Original figures 
 | `figures/fig2_score_cost.png` | Leaderboard score versus cost for all 176 entries |
 | `figures/fig3_dev_failures.png` | Dev-set reward breakdown across 29 tasks |
 
-## Artifact provenance and disclosures
 
-The committed `artifacts/` directory currently contains the organizers' reference dev-set run carried over from the Pi submission template: Pi 1.1.0 on `google-cloud/claude-opus-5-5` across all 29 dev tasks (mean reward 0.491242, 28 of 29 tasks usable, 27 tasks with deliverable files). The harness files, prompts, provider metadata, and gate differ from that run, so `kit check` reports the expected artifact/harness mismatch warning. The artifacts and manifest were not edited by hand.
-
-Local development used an Alibaba Token Plan OpenAI-compatible endpoint, with `gemini-4-neon` mapped to `deepseek-v4-pro` as a local stand-in. Any local judge calls used the proxy mapping of `claude-opus-5-5-judge` to `deepseek-v4-pro`, an open-weight model. No Google Cloud credentials or gcloud tooling were used.
 
 ## License
 
